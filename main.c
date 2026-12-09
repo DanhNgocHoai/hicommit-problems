@@ -6,4 +6,8 @@ int main() {
     
     float h_m = h / 100.0f;
     bmi = w / (h_m * h_m);
-return 0;
+      if (bmi < 18.5f) {
+        printf("UNDERWEIGHT\n");
+  else if (bmi < 25f) {
+  printf("NORMAL\n");
+  }
