@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() {
-    double w, h, bmi;
+    float w, h, bmi;
     scanf("%lf %lf", &w, &h);
     bmi = (w * 10000.0) / (h * h);
     if (bmi < 18.5) {
