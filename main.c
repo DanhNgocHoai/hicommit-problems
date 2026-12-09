@@ -8,42 +8,44 @@ int main() {
         return 0;
     }
     if (k > 50) {
-        tiendien += 50 * 1678;
+        tiendien += 50LL * 1678;
         k -= 50;
     } else {
-        tiendien += k * 1678;
+        tiendien += (long long)k * 1678;
         k = 0;
     }
     if (k > 50) {
-        tiendien += 50 * 1734;
+        tiendien += 50LL * 1734;
         k -= 50;
     } else {
-        tiendien += k * 1734;
+        tiendien += (long long)k * 1734;
         k = 0;
     }
     if (k > 100) {
-        tiendien += 100 * 2014;
+        tiendien += 100LL * 2014;
         k -= 100;
     } else {
-        tiendien += )k * 2014;
+        tiendien += (long long)k * 2014;
         k = 0;
     }
     if (k > 100) {
-        tiendien += 100 * 2536;
+        tiendien += 100LL * 2536;
         k -= 100;
     } else {
-        tiendien += k * 2536;
+        tiendien += (long long)k * 2536;
         k = 0;
     }
     if (k > 100) {
-        tiendien += 100 * 2834;
+        tiendien += 100LL * 2834;
         k -= 100;
     } else {
-        tiendien += k * 2834;
+        tiendien += (long long)k * 2834;
         k = 0;
     }
     if (k > 0) {
-        tiendien += k * 2927;
+        tiendien += (long long)k * 2927;
     }
+
+      printf("%lld\n", tiendien);
     return 0;
 }
