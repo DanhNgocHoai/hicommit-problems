@@ -8,6 +8,8 @@ int main() {
     bmi = w / (h_m * h_m);
       if (bmi < 18.5f) {
         printf("UNDERWEIGHT\n");
-  else if (bmi < 25f) {
-  printf("NORMAL\n");
-  }
+    } else if (bmi < 25.0f) {
+        printf("NORMAL\n");
+      }
+return 0;
+      }
