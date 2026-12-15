@@ -15,5 +15,9 @@ if ( m == 1 || m == 3 || m== 5 || m == 7 || m == 8 || m == 10 || m == 12) {
   max_day = 30;
 } else {
   max_day = 28;
-}
+} if (d <= max_day);
+printf("VALID\n"){
+} else {
+  printf ("INVALID\n")
 return 0;
+}
