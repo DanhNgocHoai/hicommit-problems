@@ -9,7 +9,5 @@ int main() {
         i = i + 1;
     }
     printf("%d\n", g);
-    return 0;
-}
   return 0;
 }
