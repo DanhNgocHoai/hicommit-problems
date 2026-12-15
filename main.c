@@ -4,3 +4,8 @@ int main() {
   scanf("d%d%d", &d, &m, &y,) !=3 }
   return 0;
 }
+  int max_day = 0;
+if (y <= 0|| m < 1 || m > 12 || d<1) {
+  printf("INVALID\n");
+  return 0;
+}
