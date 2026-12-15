@@ -1,11 +1,8 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+    double gpa, min;
+    int abs;
+    if (scanf("%lf %lf %d", &gpa, &min, &abs) != 3) {
+    }
+  return 0;
 }
