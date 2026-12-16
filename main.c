@@ -13,6 +13,13 @@ int main() {
                 break;
             }
         }
-
+        if (i == 1) {
+            printf("YES\n");
+        } else {
+            printf("NO\n");
+        }
+    }
+    return 0;
+}
 
   
