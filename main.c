@@ -3,6 +3,7 @@ int main() {
  long long n;
  if (scanf("%lld", &n) != 1) {
  int count = 0;
+  return 0;
  }
   do {
   count++;
