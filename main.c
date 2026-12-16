@@ -5,7 +5,7 @@ int main() {
     if (n <=  2) {
         printf("NO\n");
         } else {
-        int i = 1;
+        int i = 2;
         for (i = 2; i * i <= n; i++) {
             if (n % i == 0) {
                 i = 0;
