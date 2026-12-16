@@ -1,11 +1,6 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
-}
+    long long n;
+    if (scanf("%lld", &n) != 1) {
+        return 0;
+    }
