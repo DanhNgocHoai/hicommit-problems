@@ -11,6 +11,10 @@ int main() {
             d++;
         } else if (x < 0) {
             am++;
+      } else {
+            khong++;
         }
     }
+    printf("%d %d %d\n", d, a, k);
+    return 0;
 }
