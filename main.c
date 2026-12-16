@@ -6,5 +6,11 @@ int main() {
         return 0;
   }
     for (int i = 0; i < n; i++) {
-      }
-       }
+           scanf("%d", &x);
+        if (x > 0) {
+            d++;
+        } else if (x < 0) {
+            am++;
+        }
+    }
+}
